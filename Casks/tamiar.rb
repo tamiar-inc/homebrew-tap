@@ -1,6 +1,6 @@
 cask "tamiar" do
-  version "0.2.0"
-  sha256 "2c04f001d3f565cfc4eabbac38399a4e64ab84585407f94f806762369c09ae9e"
+  version "0.3.1"
+  sha256 "dd3a88e0a66b5050b38809ae7bf15799d10f781fc034e9353567102c89196237"
 
   url "https://github.com/tamiar-inc/homebrew-tap/releases/download/v#{version}/Tamiar_#{version}_universal.dmg"
   name "Tamiar"
